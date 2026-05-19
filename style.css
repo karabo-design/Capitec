@@ -1,0 +1,87 @@
+body {
+    background-color: rgb(249, 249, 254);
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 70%;
+    filter: drop-shadow(0 0 10px rgb(255, 255, 255));
+}
+
+.logo img {
+    width: 60%;
+    height: 60%;
+    border-radius: 70%;
+}
+
+.logo h2 {
+    color: rgb(14, 5, 5);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+@media (min-width: 300px) {
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logo img {
+        width: 70%;
+        height: 70%;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+}
+
+.container h1 {
+    color: rgb(241, 12, 12);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 20px 20px 60px;
+}
+
+.button button{
+  background-color: royalblue;
+    color: rgb(245, 242, 241);
+    border-radius: 30px;   
+    border: none;
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.menu ul button a{
+    text-decoration: none;
+    color: black;
+}
+
+.menu ul button{
+    border-radius: 10px;
+    border: 1px solid grey;
+    padding: 20px 30px;
+    
+}
+
+.main-btn button{
+  background-color: royalblue;
+    color: rgb(19, 6, 1);
+    border-radius: 10px;   
+    border: none;
+    padding: 5px 170px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-content: center;
+}
+
+.main-btn a{
+    text-decoration: none;
+    color: rgb(229, 229, 235);
+}
